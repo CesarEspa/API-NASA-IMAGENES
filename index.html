@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NASA APOD - Equipo de Desarrollo</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+ 
+    <nav class="navegacion">
+<div class="logo-contenedor">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/e5/NASA_logo.svg" alt="NASA Logo" class="nasa-logo">
+<span class="titulo-principal">Imagenes astronómica del día de la NASA</span>
+</div>
+</nav>
+ 
+    <div class="contenedor-principal">
+ 
+        <header class="encabezado">
+<h1>Explorador del Universo</h1>
+<p>Descubre el cosmos, una imagen a la vez.</p>
+<div class="controles-busqueda">
+<input type="date" id="entrada-fecha">
+<button id="boton-buscar">Buscar en el pasado</button>
+</div>
+</header>
+ 
+        <main id="visor-contenido" class="tarjeta-principal">
+<div class="cargando">
+<p>Conectando con el centro espacial...</p>
+</div>
+</main>
+ 
+        <section class="seccion-favoritos">
+<h2>⭐ Mis Imágenes Guardadas</h2>
+<button id="btn-borrar-todo" style="background:#7c2d12; color:white; border:none; padding:8px 15px; border-radius:6px; cursor:pointer; font-size:12px; margin-bottom:10px;">
+
+                🗑️ Borrar todos los favoritos
+</button>
+<hr>
+<div id="contenedor-favoritos" class="rejilla-favoritos">
+<p class="vacio">Aún no tienes favoritos guardados.</p>
+</div>
+</section>
+ 
+    </div>
+ 
+    <footer class="pie-pagina">
+<div class="contenido-footer">
+<p><strong>Equipo de Desarrollo:</strong></p>
+<div class="nombres-equipo">
+<span>Cesar Libardo España Salguero</span>
+<span>Leider Merchan Gutierrez</span>
+<span>Juan David Castro Rubiano</span>
+</div>
+<p class="copyright">&copy; 2026 - Laboratorio NPM NASA</p>
+</div>
+</footer>
+ 
+    <script src="app.js"></script>
+ 
+</body>
+</html>
+ 
